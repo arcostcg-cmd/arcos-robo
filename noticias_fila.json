@@ -1,0 +1,36 @@
+[
+ {
+  "titulo": "Pokemon tera treze novos lancamentos de Pikachu",
+  "resumo": "A franquia comemora seu trigésimo aniversario com o anuncio de treze novos produtos inspirados no Pikachu. A informacao foi divulgada por um portal especializado em quadrinhos.",
+  "jogo": "Pokémon",
+  "fonte": "Comic Book Resources",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CajFNaXdONmY2dndHeFRfbXVIaE1aQTcyTGl4QzhGR25MZFE1cHp5X3NWb0xqX2d2QXVFNjZpRmJUMzZPT18xZXh1V1M4UkpqZTRFMmZhcnFVWnl2bkVqY1hfYUJGUVZGNE9JeEFKc1lLV2pXM0h3SQ?oc=5",
+  "rumor": false,
+  "data": "2026-11-28T19:39:09+00:00",
+  "credito_imagem": "foto ilustrativa, Pokemon World Champ · CC BY-SA 4.0 · Wikimedia Commons",
+  "formato": "post",
+  "story": [],
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-pokemon-tera-treze-novos-lancamentos-de-pikachu-1.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-pokemon-tera-treze-novos-lancamentos-de-pikachu-2.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-pokemon-tera-treze-novos-lancamentos-de-pikachu-3.jpg"
+  ]
+ },
+ {
+  "titulo": "Rumor: Anúncio de banimento do Magic ocorre em novembro",
+  "resumo": "O último anúncio de banimento de Magic: The Gathering em 2026 está agendado para o dia 30 de novembro. A publicação original aponta cartas que necessitam de atenção na ocasião.",
+  "jogo": "Magic",
+  "fonte": "MTG Rocks",
+  "link": "https://mtgrocks.com/mtg-ban-predictions-november-30-2026/",
+  "rumor": true,
+  "data": "2026-11-27T23:52:09+00:00",
+  "credito_imagem": "foto ilustrativa, GatitaCelosa69 · CC BY-SA 4.0 · Wikimedia Commons",
+  "formato": "story",
+  "story": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-rumor-an-ncio-de-banimento-do-magic-ocorre-em-nove.jpg"
+  ],
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-rumor-an-ncio-de-banimento-do-magic-ocorre-em-nove.jpg"
+  ]
+ }
+]
