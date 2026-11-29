@@ -1,0 +1,78 @@
+[
+ {
+  "produto": "Cartas Pokemon Deck Baralho Batalha Deoxys V Copag Português",
+  "jogo": "Pokémon",
+  "loja": "mercadolivre",
+  "loja_nome": "Mercado Livre",
+  "preco": 130.59,
+  "ref": 149.9,
+  "ref_fonte": "historico",
+  "url": "https://produto.mercadolivre.com.br/MLB-4140977228",
+  "link": "https://produto.mercadolivre.com.br/MLB-4140977228",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_794294-MLA99933370693_112025-F.jpg",
+  "visto": "2026-11-23T13:02:35-03:00",
+  "descricao": "Lacrado",
+  "afiliado": false,
+  "cupom": null,
+  "preco_final": 130.59,
+  "confianca": 4,
+  "bandeira": "",
+  "unidades": null,
+  "unidade_nome": "unidades",
+  "unidade_singular": "unidade",
+  "reputacao": "",
+  "alerta_loja": "",
+  "frete_gratis": false,
+  "ainda_valendo": true,
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-cartas-pokemon-deck-baralho-batalha-deoxys-v-copag-mercadolivre-13059-1.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-cartas-pokemon-deck-baralho-batalha-deoxys-v-copag-mercadolivre-13059-2.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-cartas-pokemon-deck-baralho-batalha-deoxys-v-copag-mercadolivre-13059-3.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-cartas-pokemon-deck-baralho-batalha-deoxys-v-copag-mercadolivre-13059-4.jpg"
+  ],
+  "creditos": [
+   "Imagem do produto: Mercado Livre"
+  ],
+  "destinos": [
+   "telegram"
+  ]
+ },
+ {
+  "produto": "Combo de Booster Pokémon TCG ME 6 Reinado Delta",
+  "jogo": "Pokémon",
+  "loja": "mercadolivre",
+  "loja_nome": "Mercado Livre",
+  "preco": 211.04,
+  "ref": 250.99,
+  "ref_fonte": "historico",
+  "url": "https://produto.mercadolivre.com.br/MLB-7938247402",
+  "link": "https://produto.mercadolivre.com.br/MLB-7938247402",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_849516-MLA121564566979_112026-F.jpg",
+  "visto": "2026-11-23T13:02:53-03:00",
+  "descricao": "Lacrado",
+  "afiliado": false,
+  "cupom": null,
+  "preco_final": 211.04,
+  "confianca": 4,
+  "bandeira": "",
+  "unidades": null,
+  "unidade_nome": "unidades",
+  "unidade_singular": "unidade",
+  "reputacao": "",
+  "alerta_loja": "",
+  "frete_gratis": false,
+  "ainda_valendo": true,
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-combo-de-booster-pok-mon-tcg-me-6-reinado-delta-mercadolivre-21104-1.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-combo-de-booster-pok-mon-tcg-me-6-reinado-delta-mercadolivre-21104-2.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-combo-de-booster-pok-mon-tcg-me-6-reinado-delta-mercadolivre-21104-3.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-combo-de-booster-pok-mon-tcg-me-6-reinado-delta-mercadolivre-21104-4.jpg"
+  ],
+  "creditos": [
+   "Imagem do produto: Mercado Livre"
+  ],
+  "destinos": [
+   "telegram"
+  ]
+ }
+]
