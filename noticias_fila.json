@@ -1,0 +1,53 @@
+[
+ {
+  "titulo": "Lancamento antecipado de Pokemon TCG Flowing Fists",
+  "resumo": "A colecao Pokemon TCG Flowing Fists teve um lancamento antecipado e revelou a carta de Blastoise. A informacao foi divulgada pelo IMDb.",
+  "jogo": "Pokémon",
+  "fonte": "IMDb",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkODFKNERIYjBHaXh4R3B3SzhYRkVJc213UEEtS01PZ1BBN0xmbU9LM1dFNU9YSVpId1ItV01CWk5fN3ZYZGx4X25mQ2VIZw?oc=5",
+  "rumor": false,
+  "data": "2026-11-30T00:39:41+00:00",
+  "credito_imagem": "foto ilustrativa, Pokemon World Champ · CC BY-SA 4.0 · Wikimedia Commons",
+  "formato": "post",
+  "story": [],
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-lancamento-antecipado-de-pokemon-tcg-flowing-fists-1.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-lancamento-antecipado-de-pokemon-tcg-flowing-fists-2.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-lancamento-antecipado-de-pokemon-tcg-flowing-fists-3.jpg"
+  ]
+ },
+ {
+  "titulo": "Rumor: Novo deck de combo do Pioneer vence no MTG Arena",
+  "resumo": "O formato Pioneer voltara a ser usado em Campeonatos Regionais no proximo ano e tem recebido mais destaque. Um novo deck de combo de Spacecraft conseguiu vitorias mesmo com uma carta ausente no MTG Arena.",
+  "jogo": "Magic",
+  "fonte": "MTG Rocks",
+  "link": "https://mtgrocks.com/mtg-madcap-experiment-combo-pioneer/",
+  "rumor": true,
+  "data": "2026-11-30T03:04:10+00:00",
+  "credito_imagem": "foto ilustrativa, GatitaCelosa69 · CC BY-SA 4.0 · Wikimedia Commons",
+  "formato": "story",
+  "story": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-rumor-novo-deck-de-combo-do-pioneer-vence-no-mtg-a.jpg"
+  ],
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-rumor-novo-deck-de-combo-do-pioneer-vence-no-mtg-a.jpg"
+  ]
+ },
+ {
+  "titulo": "Rumor: Jogadores desqualificados por alegações de fraude",
+  "resumo": "Vários jogadores profissionais foram desqualificados por alegações de fraude durante o campeonato de Legacy no Japão. O evento reuniu um grande público no fim de semana.",
+  "jogo": "Magic",
+  "fonte": "MTG Rocks",
+  "link": "https://mtgrocks.com/multiple-mtg-pro-players-disqualified-for-cheating-allegations-at-698-player-event/",
+  "rumor": true,
+  "data": "2026-11-29T21:40:44+00:00",
+  "credito_imagem": "foto ilustrativa, GatitaCelosa69 · CC BY-SA 4.0 · Wikimedia Commons",
+  "formato": "story",
+  "story": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-rumor-jogadores-desqualificados-por-alega-es-de-fr.jpg"
+  ],
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/news-rumor-jogadores-desqualificados-por-alega-es-de-fr.jpg"
+  ]
+ }
+]
