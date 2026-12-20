@@ -1,0 +1,78 @@
+[
+ {
+  "produto": "Caixa de Booster Megaevolução 5 - Escuridão Absoluta",
+  "jogo": "Pokémon",
+  "loja": "copag_ml",
+  "loja_nome": "Loja Oficial Pokémon (Mercado Livre)",
+  "preco": 379.9,
+  "ref": 449.98,
+  "ref_fonte": "historico",
+  "url": "https://produto.mercadolivre.com.br/MLB-7077055110",
+  "link": "https://produto.mercadolivre.com.br/MLB-7077055110",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_888676-MLA113640309182_072026-F.jpg",
+  "visto": "2026-11-23T12:59:56-03:00",
+  "descricao": "Lacrada, nacional (PT-BR), 36 boosters",
+  "afiliado": false,
+  "cupom": null,
+  "preco_final": 379.9,
+  "confianca": 5,
+  "bandeira": "🇧🇷",
+  "unidades": 36,
+  "unidade_nome": "boosters",
+  "unidade_singular": "booster",
+  "reputacao": "Loja Oficial, MercadoLíder Platinum, +1 mi de vendas",
+  "alerta_loja": "",
+  "frete_gratis": false,
+  "ainda_valendo": true,
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-caixa-de-booster-megaevolu-o-5-escurid-o-absoluta-copag_ml-37990-1.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-caixa-de-booster-megaevolu-o-5-escurid-o-absoluta-copag_ml-37990-2.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-caixa-de-booster-megaevolu-o-5-escurid-o-absoluta-copag_ml-37990-3.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-caixa-de-booster-megaevolu-o-5-escurid-o-absoluta-copag_ml-37990-4.jpg"
+  ],
+  "creditos": [
+   "Imagem do produto: Loja Oficial Pokémon (Mercado Livre)"
+  ],
+  "destinos": [
+   "telegram"
+  ]
+ },
+ {
+  "produto": "Blister Triplo Megaevolução 5 - Escuridão Absoluta",
+  "jogo": "Pokémon",
+  "loja": "copag_ml",
+  "loja_nome": "Loja Oficial Pokémon (Mercado Livre)",
+  "preco": 29.9,
+  "ref": 42.99,
+  "ref_fonte": "historico",
+  "url": "https://produto.mercadolivre.com.br/MLB-7077055152",
+  "link": "https://produto.mercadolivre.com.br/MLB-7077055152",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_650344-MLA116714869329_082026-F.jpg",
+  "visto": "2026-11-23T13:00:02-03:00",
+  "descricao": "Lacrado, nacional (PT-BR), 3 boosters",
+  "afiliado": false,
+  "cupom": null,
+  "preco_final": 29.9,
+  "confianca": 5,
+  "bandeira": "🇧🇷",
+  "unidades": 3,
+  "unidade_nome": "boosters",
+  "unidade_singular": "booster",
+  "reputacao": "Loja Oficial, MercadoLíder Platinum, +1 mi de vendas",
+  "alerta_loja": "",
+  "frete_gratis": false,
+  "ainda_valendo": true,
+  "slides": [
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-blister-triplo-megaevolu-o-5-escurid-o-absoluta-copag_ml-2990-1.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-blister-triplo-megaevolu-o-5-escurid-o-absoluta-copag_ml-2990-2.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-blister-triplo-megaevolu-o-5-escurid-o-absoluta-copag_ml-2990-3.jpg",
+   "/home/runner/work/arcos-robo/arcos-robo/imagens/promo-blister-triplo-megaevolu-o-5-escurid-o-absoluta-copag_ml-2990-4.jpg"
+  ],
+  "creditos": [
+   "Imagem do produto: Loja Oficial Pokémon (Mercado Livre)"
+  ],
+  "destinos": [
+   "telegram"
+  ]
+ }
+]
